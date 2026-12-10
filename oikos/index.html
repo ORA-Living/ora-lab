@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="ora-lab-release" content="1.3">
+<meta name="ora-lab-release" content="1.4">
 <title>OIKOS by ORA · Your whole building, under one system</title>
 <meta name="description" content="OIKOS is the system ORA LAB builds to run a whole building: energy, water, heating, lights, security and access, installed on site. OIKOS lives in the building and runs with or without the internet, depending on what each device can do on its own. Ask OIKOS always needs a connection.">
 <meta name="color-scheme" content="light">
@@ -19,7 +19,7 @@
 <link rel="icon" type="image/svg+xml" href="../files/favicon.svg">
 <link rel="preload" href="../files/fonts/jost-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../css/site.css">
-<style>@media (min-width:561px){.caps.big.five>div:last-child{grid-column:span 2}}.caps.big+.note,.figrow+.caps-title{max-width:78ch}.caps-title{margin:clamp(26px,3.4vw,40px) 0 14px}.caps-title+.caps-lead{margin-top:-4px}.views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.views figure{margin:0}.views figure.full{grid-column:1/-1}.views img,.views video{display:block;width:100%;height:auto;aspect-ratio:1200/750;background:#F7F8F9}.views figcaption{position:static;max-width:none;background:none;border:0;padding:10px 0 0;color:var(--muted);font-size:15px;line-height:1.45}@media (max-width:820px){.views{grid-template-columns:minmax(0,1fr)}}</style>
+<style>@media (min-width:561px){.caps.big.five>div:last-child{grid-column:span 2}}.caps.big+.note,.figrow+.caps-title{max-width:78ch}.caps-title{margin:clamp(26px,3.4vw,40px) 0 14px}.caps-title+.caps-lead{margin-top:-4px}.views{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.5vw,20px)}.views figure{position:relative;margin:0;display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:0;align-content:start}.views .view{display:block;width:100%;padding:0;border:1px solid var(--line);background:#F7F8F9;color:inherit;font:inherit;border-radius:0;cursor:zoom-in;transition:border-color .25s var(--ease)}.views .view::after{content:"";position:absolute;inset:0}.views figure:hover .view{border-color:var(--ink)}.views .view:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.views img,.views video{display:block;width:100%;height:auto;aspect-ratio:1200/750;background:#F7F8F9;pointer-events:none}.views figcaption{position:static;max-width:none;background:none;border:0;padding:9px 0 0;color:var(--muted);font-size:13.5px;line-height:1.4}.views .hint{display:block;align-self:end;margin-top:6px;font-size:10px;letter-spacing:.12em;color:var(--gold-text)}.views .hint::before{content:"+";margin-right:.5em}.views .hint .pointer{display:none}@media (hover:hover) and (pointer:fine){.views .hint .touch{display:none}.views .hint .pointer{display:inline}}@media (max-width:1099px){.views{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:clamp(16px,2.4vw,24px)}}@media (max-width:560px){.views figcaption{font-size:12.5px;line-height:1.35;padding-top:7px}.views .hint{font-size:9.5px;letter-spacing:.1em}}dialog.dlg.viewer{width:min(1202px,calc(100% - 20px));overflow:hidden}dialog.dlg.viewer[open]{display:flex;flex-direction:column}.viewer .dh{position:static;flex:none;padding:10px 12px 10px 18px}.viewer .dh p{margin:0;color:var(--ink);font-size:15px;line-height:1.4}.viewer .tools{display:flex;gap:8px;flex:none}.viewer .tools button{min-width:44px;height:44px;padding:0 14px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:0;cursor:pointer}.viewer .tools button:hover{border-color:var(--ink)}.viewer .tools button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.viewer .tools .zoom{display:none;padding:0;font-size:20px;line-height:1}.viewer .stage{flex:1 1 auto;min-height:0;overflow:auto;touch-action:pinch-zoom pan-x pan-y;background:#F7F8F9;overscroll-behavior:contain}.viewer .stage:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}.viewer .stage img,.viewer .stage video{display:block;width:100%;height:auto;aspect-ratio:1200/750}.viewer .stage img{cursor:zoom-in}.viewer .stage.zoomed img,.viewer .stage.zoomed video{width:200%;max-width:none}.viewer .stage.zoomed img{cursor:zoom-out}@media (max-width:900px){.viewer .tools .zoom{display:block}.viewer .dh{padding:8px 8px 8px 14px}.viewer .dh p{font-size:13.5px}}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -97,26 +97,111 @@
       </div>
       <div class="views">
         <figure class="rv">
-          <img src="../files/oikos_the_day.png" alt="A 24-hour dial showing the day's power sources, sunlight, pump runs and boiler firing; the hand at 11:08, running on solar." loading="lazy" decoding="async" width="2400" height="1500">
+          <button type="button" class="view" aria-haspopup="dialog" aria-label="Enlarge: One face for the whole house, around the clock.">
+            <img src="../files/oikos_the_day.png" alt="A 24-hour dial showing the day's power sources, sunlight, pump runs and boiler firing; the hand at 11:08, running on solar." loading="lazy" decoding="async" width="2400" height="1500">
+          </button>
           <figcaption>One face for the whole house, around the clock.</figcaption>
+          <span class="hint mono" aria-hidden="true"><span class="touch">Tap to enlarge</span><span class="pointer">Click to enlarge</span></span>
         </figure>
         <figure class="rv">
-          <img src="../files/oikos_energy.png" alt="Energy flow diagram: sun feeding the home and charging the battery; grid off; generator on standby." loading="lazy" decoding="async" width="2400" height="1500">
+          <button type="button" class="view" aria-haspopup="dialog" aria-label="Enlarge: Every watt, from where it comes to where it goes.">
+            <img src="../files/oikos_energy.png" alt="Energy flow diagram: sun feeding the home and charging the battery; grid off; generator on standby." loading="lazy" decoding="async" width="2400" height="1500">
+          </button>
           <figcaption>Every watt, from where it comes to where it goes.</figcaption>
+          <span class="hint mono" aria-hidden="true"><span class="touch">Tap to enlarge</span><span class="pointer">Click to enlarge</span></span>
         </figure>
-        <figure class="full rv">
-          <img src="../files/oikos_heating_season.png" alt="Heating fuel chart: usable fuel since 12 November, bars for how cold each day was (degree days), a cumulative cost line rising to about $180 spent so far at $1.43 a litre, and a forecast showing tank 2 empty around 15 December, the swap to tank 1, and tank 1 empty in late February." loading="lazy" decoding="async" width="2400" height="1500">
+        <figure class="rv">
+          <button type="button" class="view" aria-haspopup="dialog" aria-label="Enlarge: The season so far, what it has cost, and the day each tank runs dry.">
+            <img src="../files/oikos_heating_season.png" alt="Heating fuel chart: usable fuel since 12 November, bars for how cold each day was (degree days), a cumulative cost line rising to about $180 spent so far at $1.43 a litre, and a forecast showing tank 2 empty around 15 December, the swap to tank 1, and tank 1 empty in late February." loading="lazy" decoding="async" width="2400" height="1500">
+          </button>
           <figcaption>The season so far, what it has cost, and the day each tank runs dry.</figcaption>
+          <span class="hint mono" aria-hidden="true"><span class="touch">Tap to enlarge</span><span class="pointer">Click to enlarge</span></span>
         </figure>
-        <figure class="full rv">
-          <video id="water-loop" autoplay muted loop playsinline preload="metadata" poster="../files/oikos_water_poster.png" width="1920" height="1200" aria-label="A well, a running pump and a tank at 64 % with a float on the water surface.">
-            <source src="../files/oikos_water_loop.webm" type="video/webm">
-            <source src="../files/oikos_water_loop.mp4" type="video/mp4">
-          </video>
+        <figure class="rv">
+          <button type="button" class="view" aria-haspopup="dialog" aria-label="Enlarge: Water that moves itself, and says how much is left.">
+            <video id="water-loop" autoplay muted loop playsinline preload="metadata" poster="../files/oikos_water_poster.png" width="1920" height="1200" aria-label="A well, a running pump and a tank at 64 % with a float on the water surface.">
+              <source src="../files/oikos_water_loop.webm" type="video/webm">
+              <source src="../files/oikos_water_loop.mp4" type="video/mp4">
+            </video>
+          </button>
           <figcaption>Water that moves itself, and says how much is left.</figcaption>
+          <span class="hint mono" aria-hidden="true"><span class="touch">Tap to enlarge</span><span class="pointer">Click to enlarge</span></span>
         </figure>
       </div>
-      <script>(function(){var video=document.getElementById('water-loop');if(video&&window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){video.removeAttribute('autoplay');video.pause();video.controls=true;}})();</script>
+      <dialog class="dlg viewer" id="view-dialog" aria-labelledby="view-caption">
+        <div class="dh">
+          <p id="view-caption"></p>
+          <div class="tools">
+            <button type="button" class="zoom" aria-pressed="false" aria-label="Zoom in">+</button>
+            <button type="button" class="close mono">Close</button>
+          </div>
+        </div>
+        <div class="stage" tabindex="0" role="group" aria-label="Enlarged view"></div>
+      </dialog>
+      <script>
+(function () {
+  'use strict';
+  var calm = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var cardVideo = document.getElementById('water-loop');
+  if (cardVideo && calm) { cardVideo.removeAttribute('autoplay'); cardVideo.pause(); }
+  var dialog = document.getElementById('view-dialog');
+  if (!dialog || typeof dialog.showModal !== 'function') { return; }
+  var stage = dialog.querySelector('.stage');
+  var caption = dialog.querySelector('#view-caption');
+  var zoomButton = dialog.querySelector('.zoom');
+  var closeButton = dialog.querySelector('.close');
+  var opener = null;
+  var setZoom = function (zoomed) {
+    stage.classList.toggle('zoomed', zoomed);
+    zoomButton.setAttribute('aria-pressed', String(zoomed));
+    zoomButton.setAttribute('aria-label', zoomed ? 'Zoom out' : 'Zoom in');
+    zoomButton.textContent = zoomed ? '\u2212' : '+';
+    if (zoomed) { stage.scrollLeft = (stage.scrollWidth - stage.clientWidth) / 2; }
+  };
+  var openView = function (button) {
+    var figure = button.closest('figure');
+    var source = button.querySelector('img, video');
+    var enlarged;
+    if (source.tagName === 'VIDEO') {
+      enlarged = document.createElement('video');
+      enlarged.controls = true;
+      enlarged.loop = true;
+      enlarged.muted = true;
+      enlarged.playsInline = true;
+      enlarged.autoplay = !calm;
+      enlarged.preload = 'metadata';
+      enlarged.poster = source.getAttribute('poster');
+      enlarged.setAttribute('aria-label', source.getAttribute('aria-label'));
+      source.querySelectorAll('source').forEach(function (item) { enlarged.append(item.cloneNode()); });
+    } else {
+      enlarged = document.createElement('img');
+      enlarged.src = source.getAttribute('src');
+      enlarged.alt = source.getAttribute('alt');
+    }
+    enlarged.width = 1200;
+    enlarged.height = 750;
+    stage.replaceChildren(enlarged);
+    caption.textContent = figure.querySelector('figcaption').textContent;
+    setZoom(false);
+    opener = button;
+    dialog.showModal();
+    stage.scrollTop = 0;
+  };
+  document.querySelectorAll('.views .view').forEach(function (button) {
+    button.addEventListener('click', function () { openView(button); });
+  });
+  zoomButton.addEventListener('click', function () { setZoom(!stage.classList.contains('zoomed')); });
+  stage.addEventListener('dblclick', function (event) {
+    if (event.target.tagName === 'IMG') { setZoom(!stage.classList.contains('zoomed')); }
+  });
+  closeButton.addEventListener('click', function () { dialog.close(); });
+  dialog.addEventListener('click', function (event) { if (event.target === dialog) { dialog.close(); } });
+  dialog.addEventListener('close', function () {
+    stage.replaceChildren();
+    if (opener) { opener.focus(); opener = null; }
+  });
+}());
+      </script>
     </div>
   </section>
 
@@ -214,7 +299,7 @@
       <div><h4>ORA LAB</h4><ul><li><a href="../index.html#areas">The two areas</a></li><li><a href="../oikos/index.html">OIKOS</a></li><li><a href="../ennora/index.html">ENNORA</a></li><li><a href="../index.html#next">What comes next</a></li><li><a href="../index.html#contact">Contact</a></li></ul></div>
       <div><h4>ORA</h4><ul><li><a href="../../index.html">ORA homes in Cyprus</a></li><li><a href="../../ennora/privacy/index.html">ENNORA privacy policy</a></li><li><a href="../../ennora/terms/index.html">ENNORA terms of use</a></li><li><a href="../../ennora/support/index.html">ENNORA support</a></li></ul></div>
     </div>
-    <div class="legal mono"><span>ORA – Odisho Residential Apartments · Registered in Cyprus</span><span>© 2026 ORA · ORA LAB · release 1.3</span></div>
+    <div class="legal mono"><span>ORA – Odisho Residential Apartments · Registered in Cyprus</span><span>© 2026 ORA · ORA LAB · release 1.4</span></div>
   </div>
 </footer>
 <script src="../js/site.js"></script>
